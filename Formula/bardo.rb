@@ -1,8 +1,8 @@
 class Bardo < Formula
   desc "Local CLI that turns your coding agent into a tabletop RPG Game Master"
   homepage "https://bardo.gg"
-  url "https://registry.npmjs.org/@bardo-ttrpg/cli/-/cli-1.0.2.tgz"
-  sha256 "3b96cbad8c11f18facfeff80c943f29c9889268487fc1c74b4f8fef81accd419"
+  url "https://registry.npmjs.org/@bardo-ttrpg/cli/-/cli-1.1.0.tgz"
+  sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   license "MIT"
 
   depends_on "node"
