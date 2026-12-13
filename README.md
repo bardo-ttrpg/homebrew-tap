@@ -1,9 +1,9 @@
-# Bardo's Homebrew tap
+# Bardo for Homebrew
 
 ```sh
 brew install bardo-ttrpg/tap/bardo
 ```
 
-[Bardo](https://bardo.gg) is a free, local command-line tool that turns your coding agent into a tabletop RPG Game Master. This formula installs the npm package [`@bardo-ttrpg/cli`](https://www.npmjs.com/package/@bardo-ttrpg/cli) with Homebrew's Node.js. The source, issues and other ways to install are in [bardo-ttrpg/bardo-cli](https://github.com/bardo-ttrpg/bardo-cli).
+[Bardo](https://bardo.gg) is a free tool that turns the AI coding agent you already use into a fair Game Master for your tabletop RPG. This formula installs the npm package [`@bardo-ttrpg/cli`](https://www.npmjs.com/package/@bardo-ttrpg/cli) with Homebrew's own Node.js. The source code, issues and other ways to install are in [bardo-ttrpg/bardo-cli](https://github.com/bardo-ttrpg/bardo-cli).
 
-`Formula/bardo.rb` is bumped by bardo-cli's publish workflow after each release; edit it by hand only to change how it installs.
+`Formula/bardo.rb` is updated by bardo-cli's publish workflow after each release. Edit it by hand only to change how it installs.
