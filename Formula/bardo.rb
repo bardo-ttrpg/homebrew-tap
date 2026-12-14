@@ -1,5 +1,5 @@
 class Bardo < Formula
-  desc "Local CLI that turns your coding agent into a tabletop RPG Game Master"
+  desc "Turn your AI coding agent into a fair tabletop RPG Game Master"
   homepage "https://bardo.gg"
   url "https://registry.npmjs.org/@bardo-ttrpg/cli/-/cli-1.1.0.tgz"
   sha256 "6b5e3d1dbbb73c3392b5a590ae250849cf8beefabdac9a5806d390ce60196f15"
